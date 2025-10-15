@@ -1,0 +1,19 @@
+# confs/gmm_config.yaml
+# Top-level config composition
+defaults:
+  - experiments: default   # pulls from ./confs/experiments/default.yaml
+  - gmm: base_gmm               # pulls from ./confs/gmm.yaml
+  - training: mnist_training_default      # pulls from ./confs/training/default.yaml
+  - replay: default        # pulls from ./confs/replay/default.yaml
+
+seed: 42
+device: cuda:0
+vae_device: cuda:2
+debug: false
+
+use_contr_div: True
+use_score_matching: False
+
+# You can also add global fields here
+experiment_name: "MNIST Experiment"
+experiment_notes: ""

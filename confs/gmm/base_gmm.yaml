@@ -1,0 +1,5 @@
+R: 8.0
+big_K: 200
+margin: 4.0
+N_sq: 100
+sigma: 1e-2

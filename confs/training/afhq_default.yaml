@@ -1,0 +1,16 @@
+input_dim: 2
+hidden_dim: 32
+lr: 0.01
+epochs: 200
+batch_size: 128
+L: 200
+
+alpha:
+  min: 0.001
+  max: 0.001
+
+sigma:
+  min: 0.01
+  max: 0.01
+
+reg_scale: 1.0
